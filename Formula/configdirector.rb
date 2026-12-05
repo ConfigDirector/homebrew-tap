@@ -1,8 +1,8 @@
 class Configdirector < Formula
   desc "Command-line tool for ConfigDirector feature flags and remote config"
   homepage "https://www.configdirector.com"
-  url "https://registry.npmjs.org/@configdirector/cli/-/cli-0.27.0.tgz"
-  sha256 "3fe051fb9a1262cf09f700e1ef5c49a5fb343eb7cbd987d4c90eb7fbd026caf8"
+  url "https://registry.npmjs.org/@configdirector/cli/-/cli-0.28.0.tgz"
+  sha256 "0f67efab2585a565e72a41e3eb4feb4b4ff9c24ecf40fe1cbc86fd018d454e6f"
   license "MIT"
 
   depends_on "node"
